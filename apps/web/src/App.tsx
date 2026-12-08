@@ -38,7 +38,7 @@ function QXSplash({ onDone }: { onDone: () => void }) {
   }, [onDone]);
 
   return (
-    <div className="qx-splash" dir="rtl" aria-label="دجلة سوشيال">
+    <div className="qx-splash" dir="rtl" aria-label="وطن | WATAN">
       <div className="qx-dijla-scene" aria-hidden="true">
         <div className="dijla-sky" />
         <div className="dijla-sun" />
@@ -52,8 +52,8 @@ function QXSplash({ onDone }: { onDone: () => void }) {
         </div>
       </div>
       <div className="qx-splash-brand">
-        <span className="qx-splash-mark">د</span>
-        <strong>دجلة سوشيال</strong>
+        <span className="qx-splash-mark">و</span>
+        <strong>وطن | WATAN</strong>
         <p>منصة التواصل الاجتماعي العراقية</p>
       </div>
     </div>

@@ -35,8 +35,8 @@ export default function Layout({ children }: LayoutProps) {
       <header className="topbar">
         <div className="topbar-inner">
           <Link to="/" className="brand">
-            <span className="brand-mark">د</span>
-            <span>دجلة سوشيال</span>
+            <span className="brand-mark">و</span>
+            <span>وطن</span>
           </Link>
 
           <div className="top-actions">
@@ -122,7 +122,7 @@ export default function Layout({ children }: LayoutProps) {
           </Link>
 
           <div className="sidebar-footer">
-            <span>دجلة سوشيال</span>
+            <span>وطن</span>
           </div>
         </aside>
 

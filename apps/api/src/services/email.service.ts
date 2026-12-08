@@ -5,7 +5,7 @@ export async function sendPasswordResetEmail(to: string, code: string) {
   if (!apiKey) throw new Error('EMAIL_PROVIDER_NOT_CONFIGURED');
 
   const from = process.env.RESEND_FROM_EMAIL || 'Dijla <onboarding@resend.dev>';
-  const subject = 'رمز إعادة تعيين كلمة مرور دجلة';
+  const subject = 'رمز إعادة تعيين كلمة مرور وطن';
 
   const response = await fetch(RESEND_ENDPOINT, {
     method: 'POST',
@@ -19,7 +19,7 @@ export async function sendPasswordResetEmail(to: string, code: string) {
       subject,
       html: `
         <div dir="rtl" style="font-family:Arial,sans-serif;line-height:1.7">
-          <h2>إعادة تعيين كلمة المرور — دجلة</h2>
+          <h2>إعادة تعيين كلمة المرور — وطن</h2>
           <p>رمز إعادة التعيين الخاص بك:</p>
           <p style="font-size:32px;font-weight:700;letter-spacing:8px">${code}</p>
           <p>الرمز صالح لمدة 10 دقائق ويُستخدم مرة واحدة فقط.</p>
